@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+    <div class="filters">
+
+            <input type="text" id="searchName" placeholder="ابحث باسم المنتج...">
+        
+            <select id="categoryFilter">
+            <option value="All"> All</option>
+            <option value="men's clothing">men's clothing</option>
+            <option value="jewelery">jewelery</option>
+            <option value="electronics">electronics</option>
+            <option value="women's clothing">women's clothing</option>
+            </select>
+        
+            <select id="priceFilter">
+            <option value="all">كل الأسعار</option>
+            <option value="low">أقل من 5000</option>
+            <option value="mid">من 5000 إلى 15000</option>
+            <option value="high">أعلى من 15000</option>
+            </select>
+        
+        </div>
+    
+    <div class="mood">
+        <h3 class="moodTitle">Light Mood</h3>
+        <button class="btn"> Switch to Dark Mood</button>
+    </div>
+
+    <div class="cards"></div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>

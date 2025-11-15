@@ -1,0 +1,83 @@
+
+body {
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+body.light {
+    background-color: white;
+    color: black;
+    transition: 0.3s ease-in-out;
+}
+body.dark {
+    background-color: rgb(36, 35, 35);
+    color: white;
+    transition: 0.3s ease-in-out;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.subDiv {
+    width: 410px;
+    height: 600px;
+    /* background: rgb(245, 240, 240); */
+    border: 1px solid white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    margin: 5px;
+}
+
+
+.subDiv img {
+    width: 80%;
+    height: 65%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.mood {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    gap: 15px;
+}
+.btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+    margin: 10px;
+    cursor: pointer;
+    font-size: 20px;
+}
+.moodTitle {
+    font-size: 25px;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin: 20px;
+}
+
+.filters input,
+.filters select {
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
